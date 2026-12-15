@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.git/
+.venv/
+venv/
+data/
+eval_outputs/
+models/
+.cache/
+*.wav
+*.mp3

@@ -1,0 +1,30 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Hugging Face & local caches
+.cache/
+*.ipynb_checkpoints/
+
+# Generated data, model checkpoints, and evaluation artifacts
+data/
+models/
+eval_outputs/
+*.wav
+*.parquet
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
