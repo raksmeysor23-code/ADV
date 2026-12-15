@@ -1,6 +1,5 @@
 # Khmer Text-to-Speech Using Pretrained MMS-TTS & Fine-Tuning
-
-**Group 5, FIE** — Taing Korngmeng, Sroeun Bunnarith, Sor Raksmey
+ Sor Raksmey
 
 A complete end-to-end Khmer Text-to-Speech (TTS) project built around Meta's **`facebook/mms-tts-khm`** (VITS architecture), single-speaker fine-tuning on the **DDD Cambodia Khmer Speech Dataset**, objective/subjective evaluation (**CER**, **Inference Time / RTF**, **Blind MOS**), and a **Dockerized Streamlit web application**.
 
